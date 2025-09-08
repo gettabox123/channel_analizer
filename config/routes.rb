@@ -11,5 +11,6 @@ Rails.application.routes.draw do
   # get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
 
   # Defines the root path route ("/")
-  # root "posts#index"
+  root "axelit#index"
+  get 'axelit/flag_icons', to: 'axelit#flag_icons', as: :flag_icons
 end
