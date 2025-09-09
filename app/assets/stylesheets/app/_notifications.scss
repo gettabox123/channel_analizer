@@ -40,23 +40,23 @@
     }
     .tost-icon{
       font-size: 20px;
-      color: rgb(var(--primary),1);
+      color: #{'rgb(var(--primary), 1)'};
     }
   }
 }
 .app-center{
   right: 38%;
-  border: 1px solid rgb(var(--secondary), 0.4);
+  border: 1px solid #{'rgb(var(--secondary), 0.4)'};
   .toast-line::before{
-    background: rgb(var(--secondary), 1) !important;
+    background: #{'rgb(var(--secondary), 1)'} !important;
   }
 }
 .app-left{
-  border: 1px solid rgb(var(--success), 0.4);
+  border: 1px solid #{'rgb(var(--success), 0.4)'};
   left: 46px;
   top: 10px;
   .toast-line::before{
-    background: rgb(var(--success), 1) !important;
+    background: #{'rgb(var(--success), 1)'} !important;
   }
 }
 .toast-close{

@@ -17,7 +17,7 @@
   @include select_mixin("#{$name}", map-get($colors, $name));
 }
 .select2-dropdown{
-  background-color: rgba(var(--white),1) !important;
+  background-color: #{'rgba(var(--white), 1)'} !important;
 }
 .app-form{
 
@@ -26,7 +26,7 @@
     .select2-selection--single {
       height: calc(1.75rem + 0.75rem + calc(var(--bs-border-width) * 2));
       .select2-selection__rendered{
-        color: rgba(var(--secondary), 1);
+        color: #{'rgba(var(--secondary), 1)'};
         font-weight: 500;
         line-height: 2.50rem;
         padding-left: 1rem;
@@ -36,14 +36,14 @@
         b{
           margin-left: -16px;
           border-width: 6px 6px 0 6px;
-          border-color: rgb(var(--secondary)) transparent transparent transparent;
+          border-color: #{'rgb(var(--secondary))'} transparent transparent transparent;
         }
       }
     }
 
     .select2-selection{
-      background-color: rgba(var(--white),1);
-      border: 1px solid rgba(var(--secondary),.4);
+      background-color: #{'rgba(var(--white), 1)'};
+      border: 1px solid #{'rgba(var(--secondary), .4)'};
       border-radius: var(--app-border-radius);
     }
     .select2-selection--multiple{
@@ -53,8 +53,8 @@
         padding: 0 6px;
       }
       .select2-selection__choice {
-        background-color: rgb(var(--secondary),.1);
-        border: 1px dashed rgb(var(--secondary),1);
+        background-color: #{'rgb(var(--secondary), .1)'};
+        border: 1px dashed #{'rgb(var(--secondary), 1)'};
       }
     }
   }
@@ -65,17 +65,17 @@
 
 .select2-container--default {
   .select2-dropdown--below{
-    border-color:rgb(var(--secondary),.4) ;
+    border-color:#{'rgb(var(--secondary), .4)'} ;
   }
   .select2-results__option--highlighted{
     &.select2-results__option--selectable{
-      background-color: rgb(var(--primary),1) !important;
-      color: rgba(var(--white),1) !important;
+      background-color: #{'rgb(var(--primary), 1)'} !important;
+      color: #{'rgba(var(--white), 1)'} !important;
     }
   }
   .select2-results__option--selected{
-    background-color: rgb(var(--primary),.1);
-    color: rgb(var(--primary),1);
+    background-color: #{'rgb(var(--primary), .1)'};
+    color: #{'rgb(var(--primary), 1)'};
   }
 }
 
@@ -85,7 +85,7 @@
     .select2-selection--single {
       height: calc(1.75rem + 0.75rem + calc(var(--bs-border-width) * 2));
       .select2-selection__rendered{
-        color: rgb(var(--dark), 75);
+        color: #{'rgb(var(--dark), 75)'};
         font-weight: 500;
         line-height: 2.50rem;
         padding-left: 1rem;
@@ -95,13 +95,13 @@
         b{
           margin-left: -16px;
           border-width: 6px 6px 0 6px;
-          border-color: rgb(var(--secondary)) transparent transparent transparent;
+          border-color: #{'rgb(var(--secondary))'} transparent transparent transparent;
         }
       }
     }
     .select2-selection{
-      background-color: rgba(var(--white),1);
-      border: 1px solid rgba(var(--secondary),.4);
+      background-color: #{'rgba(var(--white), 1)'};
+      border: 1px solid #{'rgba(var(--secondary), .4)'};
       border-radius: var(--app-border-radius);
     }
     .select2-selection--multiple{
@@ -114,8 +114,8 @@
 
       }
       .select2-selection__choice {
-        background-color: rgb(var(--secondary),.1);
-        border: 1px dashed rgb(var(--secondary),1);
+        background-color: #{'rgb(var(--secondary), .1)'};
+        border: 1px dashed #{'rgb(var(--secondary), 1)'};
         border-radius: var(--app-border-radius);
       }
     }

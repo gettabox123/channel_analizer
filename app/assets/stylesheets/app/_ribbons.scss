@@ -174,14 +174,14 @@
 // 1. ribbon
 .ribbon-box {
     position: relative;
-    border: 1px solid rgb(var(--secondary), 0.2);
-    background-color: rgba(var(--white),1);
+    border: 1px solid #{'rgb(var(--secondary), 0.2)'};
+    background-color: #{'rgba(var(--white), 1)'};
     border-radius: var(--app-border-radius);
     padding: 20px;
     .ribbon {
         position: absolute;
         padding: 4px 16px;
-        color: rgba(var(--white),1);
+        color: #{'rgba(var(--white), 1)'};
         font-size: 14px;
         font-weight: 600;
 
@@ -208,7 +208,7 @@
 .ribbon-shape {
     position: absolute;
     padding: 4px 16px;
-    color: rgba(var(--white),1);
+    color: #{'rgba(var(--white), 1)'};
     font-size: 14px;
     font-weight: 600;
 
@@ -271,7 +271,7 @@
 // 3.  arrow ribbon
 .arrow-ribbon {
     position: absolute;
-    color: rgba(var(--white),1);
+    color: #{'rgba(var(--white), 1)'};
     padding: 6px 15px;
 
     &:before {
@@ -322,7 +322,7 @@
 .ribbon-side {
     position: absolute;
     padding: 4px 16px;
-    color: rgba(var(--white),1);
+    color: #{'rgba(var(--white), 1)'};
     font-size: 14px;
     font-weight: 600;
     &::before {
@@ -368,7 +368,7 @@
 .cross-shadow-ribbon {
     position: absolute;
     margin-left: 15px;
-    color: rgba(var(--white),1);
+    color: #{'rgba(var(--white), 1)'};
     border-radius: 0 0 2px 2px;
 
     &::before {
@@ -423,7 +423,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    color: rgba(var(--white),1);
+    color: #{'rgba(var(--white), 1)'};
     padding: 0px 5px;
     &.top-left {
         left: 10px;
@@ -452,9 +452,9 @@
     height: 50px;
     display: flex;
     justify-content: space-around;
-    color: rgba(var(--white),1);
+    color: #{'rgba(var(--white), 1)'};
     align-items: center;
-    border: 1px dashed rgba(var(--white),1);
+    border: 1px dashed #{'rgba(var(--white), 1)'};
     &.circle-left {
         left: 0px;
         top: -15px;
@@ -476,14 +476,14 @@
 // 8. ribbon-file
 .ribbon-file {
     position: relative;
-    border: 1px solid rgb(var(--secondary), 0.2);
-    background-color: rgba(var(--white),1);
+    border: 1px solid #{'rgb(var(--secondary), 0.2)'};
+    background-color: #{'rgba(var(--white), 1)'};
     padding: 16px;
     overflow: hidden;
     border-radius: var(--app-border-radius);
     .ribbon {
         position: absolute;
-        color: rgba(var(--white),1);
+        color: #{'rgba(var(--white), 1)'};
         width: 93px;
         height: 52px;
         display: flex;
@@ -525,7 +525,7 @@
 
     .ribbonbox {
         font-size: 13px;
-        color: rgba(var(--white),1);
+        color: #{'rgba(var(--white), 1)'};
         text-align: center;
         line-height: 20px;
         width: 100px;

@@ -1,7 +1,7 @@
 // >>-- 79 Team css start --<<
 
 .team-box-card{
-    border: 1px solid rgba(var(--secondary),.4);
+    border: 1px solid #{'rgba(var(--secondary), .4)'};
 }
 
 .team-box {
@@ -36,7 +36,7 @@
             padding:0 20px 0 20px;
             &+{
                 .taem-contentbox{
-                    border-left: 2px dashed rgba(var(--secondary),0.1);
+                    border-left: 2px dashed #{'rgba(var(--secondary), 0.1)'};
                 }  
             }
         }

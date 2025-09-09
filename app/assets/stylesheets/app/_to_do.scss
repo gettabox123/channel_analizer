@@ -14,11 +14,11 @@
     padding: 0.5rem 1rem;
     font-size: 15px;
     margin: 10px 0;
-    background-color: rgba(var(--white),1);
-    border: 1px solid rgba(var(--secondary), 0.2);
+    background-color: #{'rgba(var(--white), 1)'};
+    border: 1px solid #{'rgba(var(--secondary), 0.2)'};
     border-radius: 10px;
     font-weight: 500;
-    color: rgba(var(--dark), 1);
+    color: #{'rgba(var(--dark), 1)'};
   }
 
 }
@@ -26,7 +26,7 @@
   &.table-bottom-border {
     & > tbody {
         & > tr {
-            border-top: 1px dashed rgba(var(--secondary), 0.4);
+            border-top: 1px dashed #{'rgba(var(--secondary), 0.4)'};
           td{
             &.notes {
               span{
@@ -42,7 +42,7 @@
   thead{
     tr{
       th{
-        color: rgba(var(--dark), 0.8);
+        color: #{'rgba(var(--dark), 0.8)'};
         font-weight: 600;
       }
       th:nth-child(2){

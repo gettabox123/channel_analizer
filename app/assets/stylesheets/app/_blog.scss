@@ -1,7 +1,7 @@
 // >>-- 54 Blog css start --<<
 .blog-card{
     background-color: transparent;
-    border: 1px solid rgba(var(--secondary),.2);
+    border: 1px solid #{'rgba(var(--secondary), .2)'};
     .card-text{
         line-break: anywhere;
         overflow: hidden;
@@ -20,7 +20,7 @@
     }
     &:hover{
         h5{
-            color: rgba(var(--primary), 1) !important;
+            color: #{'rgba(var(--primary), 1)'} !important;
         }
     }
 }
@@ -60,8 +60,8 @@
     top: 10px;
     z-index: 2;
     .badge {
-        color: rgba(var(--white),1);
-        background-color: rgba(var(--dark), 0.8);
+        color: #{'rgba(var(--white), 1)'};
+        background-color: #{'rgba(var(--dark), 0.8)'};
     }
 }
 .app-carousel {
@@ -89,12 +89,12 @@
 }
 .bloglink {
     &:hover {
-        color: rgba(var(--primary), 1);
+        color: #{'rgba(var(--primary), 1)'};
     }
 }
 .blog-list {
     li {
-        color: rgba(var(--secondary), 1);
+        color: #{'rgba(var(--secondary), 1)'};
         padding: 5px 0px;
     }
 }

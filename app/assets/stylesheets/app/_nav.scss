@@ -19,7 +19,7 @@
     .app-logo {
         &:hover {
             .toggle-semi-nav {
-                background-color: rgba(var(--primary), 0.2) !important;
+                background-color: #{'rgba(var(--primary), 0.2)'} !important;
                 transition: var(--app-transition);
             }
         }
@@ -32,7 +32,7 @@ nav {
     display: inline-block;
     //box-shadow: 0 -0.8rem 1.2rem var(--light-gray);
     position: fixed;
-    background-color: rgba(var(--white),1);
+    background-color: #{'rgba(var(--white), 1)'};
     z-index: 1003;
     .app-logo {
         padding: 1.5rem 1.5rem 0 1.5rem;
@@ -66,7 +66,7 @@ nav {
                     > a {
                         padding: 0.6rem 1rem;
                         font-weight: 500;
-                        color: rgba(var(--dark), 1);
+                        color: #{'rgba(var(--dark), 1)'};
                         width: 100%;
                         display: inline-flex;
                         font-size: 16px;
@@ -74,11 +74,11 @@ nav {
                         text-transform: capitalize;
                         border-radius: 1rem;
                         &[aria-expanded="true"] {
-                            background: rgba(var(--primary), .3);
-                            color: rgba(var(--primary-dark), 1);
+                            background: #{'rgba(var(--primary), .3)'};
+                            color: #{'rgba(var(--primary-dark), 1)'};
                             font-weight: 600;
                             .badge{
-                                background-color: rgba(var(--white),.3) !important;
+                                background-color: #{'rgba(var(--white), .3)'} !important;
                             }
                         }
 
@@ -126,30 +126,30 @@ nav {
                             &:before{
                                 position: absolute;
                                 content: "";
-                                /* border: 1px solid rgba(var(--primary), 0.1); */
+                                /* border: 1px solid #{'rgba(var(--primary), 0.1)'}; */
                                 height: 100%;
                                 width: 2px;
                                 top: 0;
                                 left: 12px;
-                                background-color: rgba(var(--primary), 0.1);
+                                background-color: #{'rgba(var(--primary), 0.1)'};
                             }
 
                             a{
-                                color: rgba(var(--dark),.75);
+                                color: #{'rgba(var(--dark), .75)'};
                             }
                             &.active {
-                                color: rgba(var(--primary), 1);
+                                color: #{'rgba(var(--primary), 1)'};
                                 font-weight: 500;
                                 border-radius: 5px;
                                 a {
-                                    color: rgba(var(--primary), 1);
+                                    color: #{'rgba(var(--primary), 1)'};
                                     font-weight: 600;
                                     &::before {
-                                        background-color: rgba(var(--primary),1);
+                                        background-color: #{'rgba(var(--primary), 1)'};
                                     }
                                 }
                                 &:before{
-                                    background-color: rgba(var(--primary), 1);
+                                    background-color: #{'rgba(var(--primary), 1)'};
                                 }
                             }
 
@@ -196,7 +196,7 @@ nav {
                                             width: 8px;
                                             top: 18px;
                                             left: 9px;
-                                            background-color: rgba(var(--primary), 0.6);
+                                            background-color: #{'rgba(var(--primary), 0.6)'};
                                         }
                                     }
                                 }
@@ -212,15 +212,15 @@ nav {
             margin-bottom: 0.75rem;
             span {
                 //text-transform: uppercase;
-                color: rgba(var(--secondary-dark), 1);
+                color: #{'rgba(var(--secondary-dark), 1)'};
                 font-size: 13px;
                 font-weight: 500;
                 background-color: transparent;
                 //padding: 0.2rem 1rem;
                 border-radius: 5px;
                 text-decoration: underline;
-                -webkit-text-decoration-color: rgba(var(--secondary-dark), .4);
-                text-decoration-color: rgba(var(--secondary-dark), .4);
+                -webkit-text-decoration-color: #{'rgba(var(--secondary-dark), .4)'};
+                text-decoration-color: #{'rgba(var(--secondary-dark), .4)'};
             }
         }
 
@@ -228,7 +228,7 @@ nav {
             padding: 0.5rem 1rem;
             .btn {
                 padding: 0;
-                color: rgba(var(--secondary), 1);
+                color: #{'rgba(var(--secondary), 1)'};
                 font-weight: 500;
                 .ti {
                     &:before {
@@ -274,7 +274,7 @@ nav {
                         text-overflow: unset;
                         overflow: unset;
                         white-space: unset;
-                        color: rgba(var(--secondary), 1);
+                        color: #{'rgba(var(--secondary), 1)'};
                         font-size: inherit;
                         transition: var(--app-transition);
                     }
@@ -349,7 +349,7 @@ nav {
                     overflow: hidden;
                     white-space: nowrap;
                     font-size: 10px;
-                    color: rgba(var(--primary), 1);
+                    color: #{'rgba(var(--primary), 1)'};
                     transition: var(--app-transition);
                 }
             }
@@ -407,8 +407,8 @@ nav {
                     padding: 2px 6px;
                     font-size: 20px;
                     border-radius: 100%;
-                    background-color: rgba(var(--primary), 0.1);
-                    color: rgba(var(--primary), 1);
+                    background-color: #{'rgba(var(--primary), 0.1)'};
+                    color: #{'rgba(var(--primary), 1)'};
                     cursor: pointer;
                     &.menu-next {
                         float: right;
@@ -453,16 +453,16 @@ nav {
                             ul {
                                 width: 240px;
                                 position: fixed;
-                                background-color: rgba(var(--white),1);
+                                background-color: #{'rgba(var(--white), 1)'};
                                 border-radius: var(--app-border-radius);
                                 margin-top: 12px;
                                 box-shadow: var(--box-shadow);
-                                border: 1px solid rgba(var(--primary), 0.2);
+                                border: 1px solid #{'rgba(var(--primary), 0.2)'};
 
                                 li{
                                     &:hover {
                                         a {
-                                            color: rgba(var(--primary), 1);
+                                            color: #{'rgba(var(--primary), 1)'};
                                             padding-left: 0.5rem;
                                             transition: var(--app-transition);
                                         }
@@ -553,7 +553,7 @@ nav {
 
                     .card {
                         box-shadow: none;
-                        border-bottom: 1px solid rgba(var(--secondary), 0.1);
+                        border-bottom: 1px solid #{'rgba(var(--secondary), 0.1)'};
                         border-radius: 0;
                         .card-body {
                             width: 1366px;

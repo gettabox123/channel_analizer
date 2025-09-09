@@ -12,7 +12,7 @@
         margin-bottom: 0;
        .checkmark {
             border-radius: 5px;
-            border: 2px solid rgba(var(--dark), 0.4);
+            border: 2px solid #{'rgba(var(--dark), 0.4)'};
         }
     }
     table {
@@ -43,7 +43,7 @@
                 td{
 
                     &:nth-child(2){
-                        color: rgba(var(--dark),1);
+                        color: #{'rgba(var(--dark), 1)'};
                         font-weight: 600;
                     }
                     &:nth-child(4){
@@ -53,7 +53,7 @@
                         font-weight: 500;
                     }
                     &:nth-child(8){
-                        color: rgba(var(--success),1);
+                        color: #{'rgba(var(--success), 1)'};
                         font-weight: 600;
                     }
                 }
@@ -65,13 +65,13 @@
     gap: 0.5rem;
     .nav-item {
         .nav-link {
-            color: rgba(var(--secondary),1) !important;
-            border: 1px dashed rgba(var(--secondary), 0.4);
+            color: #{'rgba(var(--secondary), 1)'} !important;
+            border: 1px dashed #{'rgba(var(--secondary), 0.4)'};
 
             &.active {
-                background-color: rgba(var(--primary), 0.2) !important;
-                color: rgba(var(--primary), 1) !important;
-                border: 1px dashed rgba(var(--primary), 1);
+                background-color: #{'rgba(var(--primary), 0.2)'} !important;
+                color: #{'rgba(var(--primary), 1)'} !important;
+                border: 1px dashed #{'rgba(var(--primary), 1)'};
             }
         }
     }

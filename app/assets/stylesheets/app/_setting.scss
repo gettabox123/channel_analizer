@@ -55,7 +55,7 @@
 
     li {
         .card {
-            border: 1px dashed rgba(var(--dark), .2) !important;
+            border: 1px dashed #{'rgba(var(--dark), .2)'} !important;
         }
 
         .device-menu-item {
@@ -88,11 +88,11 @@
     li {
         .card{
             &:hover{
-                border: 1px dashed rgba(var(--primary), 1) !important;
+                border: 1px dashed #{'rgba(var(--primary), 1)'} !important;
             }
         }
         .share-menu-active {
-            border: 1px dashed rgba(var(--success), 1) !important;
+            border: 1px dashed #{'rgba(var(--success), 1)'} !important;
         }
     }
 }
@@ -122,11 +122,11 @@
     .select-item {
         width: 100%;
         padding: 16px;
-        border: 1px dashed rgb(var(--dark), 0.2);
+        border: 1px dashed #{'rgb(var(--dark), 0.2)'};
         border-radius: var(--app-border-radius);
 
         &:has(input):has(input:checked) {
-            border: 1px dashed rgb(var(--success), 1);
+            border: 1px dashed #{'rgb(var(--success), 1)'};
 
         }
 
@@ -138,11 +138,12 @@
             right: 10px;
 
             &:checked {
-                background-color: rgba(var(--success));
+                background-color: #{'rgba(var(--success))'}
+;
                 border: none;
 
                 .select-item {
-                    border: 1px dashed rgb(var(--success), 1) !important;
+                    border: 1px dashed #{'rgb(var(--success), 1)'} !important;
                 }
             }
         }
@@ -151,7 +152,7 @@
     [type=radio] {
         &:checked {
             .select-item {
-                border: 1px dashed rgb(var(--success), 1) !important;
+                border: 1px dashed #{'rgb(var(--success), 1)'} !important;
             }
         }
     }
@@ -161,7 +162,7 @@
 
 .publishe-card {
     width: 100%;
-    border: 1px dashed rgb(var(--dark), 0.2);
+    border: 1px dashed #{'rgb(var(--dark), 0.2)'};
     border-radius: var(--app-border-radius);
     padding: 16px;
     display: flex;
@@ -212,13 +213,13 @@
     }
 
     .form-selectgroup {
-        border: 1px dashed rgb(var(--dark), 0.2);
+        border: 1px dashed #{'rgb(var(--dark), 0.2)'};
         border-radius: var(--app-border-radius);
 
         // padding: 1rem 1.25rem;
         &:has(input):has(input:checked) {
-            border: 1px dashed rgb(var(--primary), 1);
-            background-color: rgb(var(--primary), .1);
+            border: 1px dashed #{'rgb(var(--primary), 1)'};
+            background-color: #{'rgb(var(--primary), .1)'};
 
         }
 
@@ -244,7 +245,7 @@
             box-shadow: none;
             background-color: unset;
             input{
-                background-color: rgba(var(--primary), .1);
+                background-color: #{'rgba(var(--primary), .1)'};
 
                 &.app-small-touchspin {
                     height: 28px;
@@ -321,7 +322,7 @@
 
 .app-timeline-box{
     .timeline-border-box{
-        border: 1px dashed rgb(var(--dark), 0.2);
+        border: 1px dashed #{'rgb(var(--dark), 0.2)'};
         padding: 10px;
         border-radius: 10px;
     }

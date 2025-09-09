@@ -9,7 +9,7 @@
 .simplebar-vertical {
 	.simplebar-scrollbar {
 		&::before {
-			background-color: rgba(var(--secondary), 0.5);
+			background-color: #{'rgba(var(--secondary), 0.5)'};
 			width: 3px;
 		}
 	}
@@ -17,7 +17,7 @@
 .simplebar-horizontal {
 	.simplebar-scrollbar {
 		&::before {
-			background-color: rgba(var(--secondary), 0.5);
+			background-color: #{'rgba(var(--secondary), 0.5)'};
 			height: 4px;
 		}
 	}

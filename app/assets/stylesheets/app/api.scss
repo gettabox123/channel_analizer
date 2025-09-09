@@ -31,11 +31,11 @@
     tr{
       td{
         &:nth-child(6){
-          color: rgba(var(--info-dark),1);
+          color: #{'rgba(var(--info-dark), 1)'};
           font-weight: 500;
         }
         &:nth-child(4){
-          color: rgba(var(--dark),1);
+          color: #{'rgba(var(--dark), 1)'};
           font-weight: 600;
         }
       }
@@ -45,7 +45,7 @@
 
 .api-eshop-card {
   h6 {
-    color: rgba(var(--dark), .75);
+    color: #{'rgba(var(--dark), .75)'};
   }
 }
 // >>-- 112 Api css end --<<

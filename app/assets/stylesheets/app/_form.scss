@@ -3,28 +3,28 @@
 .app-form {
     .form-select,
     .form-control {
-        color: rgba(var(--secondary), 1);
+        color: #{'#{'rgba(var(--secondary), 1)'}'};
         font-size: 14px;
         padding: 0.8rem 0.75rem;
-        border: 1px solid rgba(var(--secondary), .4);
+        border: 1px solid #{'#{'rgba(var(--secondary), .4)'}'};
         text-overflow: ellipsis;
         border-radius: var(--app-border-radius);
         &:focus {
-            color: rgba(var(--dark), 1);
-            box-shadow: 0 0 0 0.25rem rgba(var(--primary), 0.3);
-            border: 1px solid rgba(var(--primary), .8);
+            color: #{'rgba(var(--dark), 1)'};
+            box-shadow: 0 0 0 0.25rem #{'#{'rgba(var(--primary), 0.3)'}'};
+            border: 1px solid #{'rgba(var(--primary), .8)'};
             padding-left: 1.3rem;
             transition: var(--app-transition);
         }
 
         &::placeholder {
-            color: rgba(var(--dark), 0.6) !important;
+            color: #{'rgba(var(--dark), 0.6)'} !important;
             opacity: 1;
         }
         &.is-invalid {
-            border-color: rgba(var(--danger), 1);
+            border-color: #{'#{'rgba(var(--danger), 1)'}'};
             &:focus {
-                box-shadow: 0 0 0 0.25rem rgba(var(--danger), 0.3);
+                box-shadow: 0 0 0 0.25rem #{'rgba(var(--danger), 0.3)'};
             }
         }
         &.form-control-lg {
@@ -39,12 +39,12 @@
         }
     }
     .form-label {
-        color: rgba(var(--dark), .8);
+        color: #{'rgba(var(--dark), .8)'};
         font-size: 15px;
         font-weight: 500;
     }
     .form-text {
-        color: rgba(var(--secondary), 1);
+        color: #{'#{'rgba(var(--secondary), 1)'}'};
     }
     .input-group {
         .input-group-text {
@@ -61,7 +61,7 @@
             }
             &:focus {
                 &::placeholder {
-                    color: rgba(var(--secondary), 1) !important;
+                    color: #{'#{'rgba(var(--secondary), 1)'}'} !important;
                 }
             }
         }
@@ -84,14 +84,14 @@
         padding-bottom: 20px;
         &.success {
             input {
-                border: 1px solid rgba(var(--success), 0.3);
+                border: 1px solid #{'rgba(var(--success), 0.3)'};
             }
         }
         &.error {
             input {
-                border: 1px solid rgba(var(--danger), 1);
+                border: 1px solid #{'#{'rgba(var(--danger), 1)'}'};
                 &:focus {
-                    box-shadow: 0 0 0 0.25rem rgba(var(--danger), 0.3);
+                    box-shadow: 0 0 0 0.25rem #{'rgba(var(--danger), 0.3)'};
                 }
             }
             small {
@@ -99,7 +99,7 @@
             }
         }
         small {
-            color: rgba(var(--danger), 1);
+            color: #{'#{'rgba(var(--danger), 1)'}'};
             position: absolute;
             bottom: 0;
             left: 0;
@@ -110,11 +110,11 @@
         .form-control {
             padding: 0.5rem 0.75rem;
             padding-left: 2rem;
-            border: 2px solid rgba(var(--secondary),.4);
+            border: 2px solid #{'#{'rgba(var(--secondary), .4)'}'};
             &:focus {
-                border-color: rgba(var(--primary), 1);
+                border-color: #{'#{'rgba(var(--primary), 1)'}'};
                 box-shadow: none;
-                box-shadow: 0 0 0 0.25rem rgba(var(--primary), 0.3);
+                box-shadow: 0 0 0 0.25rem #{'#{'rgba(var(--primary), 0.3)'}'};
             }
         }
         i {
@@ -131,26 +131,26 @@
 
             &:active,
             &:checked{
-                background-color: rgb(var(--primary), 1);
-                color: rgba(var(--white),1);
+                background-color: #{'#{'rgb(var(--primary), 1)'}'};
+                color: #{'rgba(var(--white), 1)'};
             }
             &:hover{
-                background-color: rgb(var(--primary), .1);
-                color: rgb(var(--primary), 1);
+                background-color: #{'#{'rgb(var(--primary), .1)'}'};
+                color: #{'#{'#{'rgb(var(--primary), 1)'}'}'};
             }
         }
     }
     &.was-validated{
         .form-control{
             &:invalid{
-                border-color: rgba(var(--danger), 1);
+                border-color: #{'#{'rgba(var(--danger), 1)'}'};
             }
             &:valid{
-                border-color: rgb(var(--success), 1);
+                border-color: #{'#{'rgb(var(--success), 1)'}'};
             }
         }
         .invalid-feedback{
-            color: rgba(var(--danger), 1);
+            color: #{'#{'rgba(var(--danger), 1)'}'};
         }
     }
     
@@ -162,7 +162,7 @@
             top: 14px;
             left: 8px;
             font-size: 20px;
-            color: rgba(var(--dark),.75);
+            color: #{'#{'rgba(var(--dark), .75)'}'};
         }
     }
 

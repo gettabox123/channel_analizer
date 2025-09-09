@@ -83,7 +83,7 @@
         color: var(--font-light-color);
       }
       &:hover {
-        background-color: rgba(var(--light), 0.2);
+        background-color: #{'rgba(var(--light), 0.2)'};
       }
     }
     &.sub-menu {
@@ -91,11 +91,11 @@
       transform: translate(280px, 96px) !important;
     }
     .active {
-      background-color: rgba(var(--primary), 1);
-      color: rgba(var(--white),1);
+      background-color: #{'rgba(var(--primary), 1)'};
+      color: #{'rgba(var(--white), 1)'};
       &:hover {
         color: var(--black);
-        background-color: rgba(var(--primary), 0.6);
+        background-color: #{'rgba(var(--primary), 0.6)'};
       }
     }
   }
@@ -113,13 +113,13 @@
       align-items: center;
       padding: 0.6rem 1rem;
       text-decoration: none;
-      color: rgba(var(--secondary),1);
+      color: #{'rgba(var(--secondary), 1)'};
       i {
         font-size: 20px;
         color: var(--font-light-color);
       }
       &:hover {
-        background-color: rgba(var(--light), 0.2);
+        background-color: #{'rgba(var(--light), 0.2)'};
       }
     }
     &.hover-submenu {

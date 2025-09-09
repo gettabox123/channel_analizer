@@ -145,7 +145,7 @@ $unit: "px"; // Feel free to change the unit.
   display: inline-block;
   width: 200px;
   height: 120px;
-  background-color: rgb(var(--light), 0.1);
+  background-color: #{'rgb(var(--light), 0.1)'};
   margin: 0.25rem;
   padding: 50px 0 !important;
   border-radius: 15px;
@@ -156,7 +156,7 @@ $unit: "px"; // Feel free to change the unit.
   display: inline-block;
   width: 150px;
   height: 120px;
-  background-color: rgb(var(--light), 0.1);
+  background-color: #{'rgb(var(--light), 0.1)'};
   margin: 0.25rem;
   padding: 50px 0 !important;
 }
@@ -179,7 +179,7 @@ $unit: "px"; // Feel free to change the unit.
   align-items: center;
   justify-content: center;
   background-color: transparent;
-  border: 2px dashed rgb(var(--dark), 0.3);
+  border: 2px dashed #{'rgb(var(--dark), 0.3)'};
   margin: auto;
 
   span {
@@ -192,7 +192,7 @@ $unit: "px"; // Feel free to change the unit.
       position: absolute;
       width: 80px;
       height: 80px;
-      border-right: 5px solid rgb(var(--primary));
+      border-right: 5px solid #{'rgb(var(--primary))'};
       left: -22px;
       top: -22px;
       border-radius: 50%;

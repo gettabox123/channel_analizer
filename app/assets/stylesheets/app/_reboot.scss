@@ -14,7 +14,7 @@ p{
 }
 
 a{
-  color: rgba(var(--dark),1);
+  color: #{'rgba(var(--dark), 1)'};
   text-decoration: none;
   &:hover {
       text-decoration: none;
@@ -68,8 +68,8 @@ h6{
 
 
 code {
-color: rgba(var(--danger), 1);
-background-color: rgba(var(--danger), 0.10);
+color: #{'rgba(var(--danger), 1)'};
+background-color: #{'rgba(var(--danger), 0.10)'};
 padding: 0 3px;
 border-radius: 5px;
 }
@@ -95,11 +95,11 @@ cursor: pointer;
 .progress-value {
   height: calc(100% - 6px);
   width: calc(100% - 6px);
-  background-color: rgba(var(--white),1);
+  background-color: #{'rgba(var(--white), 1)'};
   border-radius: 50%;
   display: grid;
   font-size: 24px;
-  color: rgba(var(--dark), 1);
+  color: #{'rgba(var(--dark), 1)'};
   padding: 5px;
   .ti{
     &:before{
@@ -118,8 +118,8 @@ cursor: pointer;
 }
 
 ::selection {
-background: rgba(var(--primary),1);
-color: rgba(var(--white),1);
+background: #{'rgba(var(--primary), 1)'};
+color: #{'rgba(var(--white), 1)'};
 }
 
 .cursor-pointer{
@@ -239,7 +239,7 @@ dark-light:var(--dark-light),
 
   .bg-#{$name} {
     background-color: rgba(#{$color},1) !important;
-    color: rgba(var(--white),1);
+    color: #{'rgba(var(--white), 1)'};
     &:hover,&:active ,&.active ,&.show,&:checked,&:focus {
       background-color: rgba(#{$color},0.80) ;
     }
@@ -254,11 +254,11 @@ dark-light:var(--dark-light),
   }
   .bg-outline-#{$name} {
     border-color: rgba(#{$color},0.8) !important;
-    background-color: rgba(var(--white),1);
+    background-color: #{'rgba(var(--white), 1)'};
     color: rgba(#{$color},0.8) !important;
     &:hover,&:active ,&.active ,&.show,&:checked,&:focus {
       background-color: rgba(#{$color},0.80) ;
-      color: rgba(var(--white),1) !important;
+      color: #{'rgba(var(--white), 1)'} !important;
     }
   }
 }
@@ -399,16 +399,16 @@ $i: 0;
     right: 0;
     width: 4px;
     height: 4px;
-    background-color: rgba(var(--secondary),0.1);
+    background-color: #{'rgba(var(--secondary), 0.1)'};
 }
 
 &::-webkit-scrollbar-thumb {
-    background-color: rgba(var(--secondary),0.3);
+    background-color: #{'rgba(var(--secondary), 0.3)'};
     border-radius: 20px;
 }
 }
 .title-text {
-  color: rgba(var(--dark), 0.8) !important;
+  color: #{'rgba(var(--dark), 0.8)'} !important;
   font-weight: 600;
 }
 .txt-ellipsis-1{

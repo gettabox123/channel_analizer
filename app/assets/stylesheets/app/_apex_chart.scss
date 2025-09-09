@@ -4,12 +4,12 @@
     display: none !important;
 }
 .apexcharts-tooltip{
-  background-color: rgba(var(--white),1) !important;
-  color: rgba(var(--dark),1) !important;
+  background-color: #{'rgba(var(--white), 1)'} !important;
+  color: #{'rgba(var(--dark), 1)'} !important;
   font-weight: 600;
   font-family: "Montserrat", system-ui;
   &.apexcharts-theme-dark{
-    color: rgba(var(--white),1) !important;
+    color: #{'rgba(var(--white), 1)'} !important;
   }
 }
 
@@ -23,8 +23,8 @@
   box-shadow: none;
   padding-left: 0;
   padding-top: 20px;
-  background: rgba(var(--white),1);
-  border: 1px solid rgba(var(--white),1);
+  background: #{'rgba(var(--white), 1)'};
+  border: 1px solid #{'rgba(var(--white), 1)'};
 }
 
 .chart-year {

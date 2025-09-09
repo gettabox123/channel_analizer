@@ -12,7 +12,7 @@
   position: absolute;
   width: 300px;
   margin: 0 20px;
-  background: rgba(var(--secondary), 0.1);
+  background: #{'rgba(var(--secondary), 0.1)'};
   border-radius: 3px;
   z-index: 1;
 }
@@ -29,8 +29,8 @@
 .board-column-header {
   position: relative;
   padding: 1rem;
-  border-top: 3px solid rgb(var(--secondary), 1);
-  color: rgba(var(--dark), 0.75);
+  border-top: 3px solid #{'rgb(var(--secondary), 1)'};
+  color: #{'rgba(var(--dark), 0.75)'};
   font-weight: 600;
 }
 
@@ -43,11 +43,11 @@
     right: 0;
     width: 4px;
     height: 4px;
-    background-color: rgba(var(--secondary),0.1);
+    background-color: #{'rgba(var(--secondary), 0.1)'};
   }
 
   &::-webkit-scrollbar-thumb {
-    background-color: rgba(var(--secondary),0.3);
+    background-color: #{'rgba(var(--secondary), 0.3)'};
     border-radius: 20px;
   }
 
@@ -85,7 +85,7 @@
 .board-item-content {
   position: relative;
   padding: 15px;
-  background: rgba(var(--white), 1);
+  background: #{'rgba(var(--white), 1)'};
   border-radius: 10px;
   font-size: 17px;
   cursor: pointer;

@@ -7,7 +7,7 @@
         &.nav-pill-#{$name}{
             &.active{
                 background-color: rgba(#{$color},1);
-                color: rgba(var(--white),1);
+                color: #{'rgba(var(--white), 1)'};
             }
         }
     }
@@ -27,7 +27,7 @@
 
 .simple-list-example-scrollspy{
     .active{
-        color: rgba(var(--primary),1);
+        color: #{'rgba(var(--primary), 1)'};
     }
 }
 

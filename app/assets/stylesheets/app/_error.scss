@@ -13,7 +13,7 @@
         font-size: calc(22px + (36 - 22) * ((100vw - 300px) / (1920 - 300)));
     }
     p{
-        color: rgb(var(--dark), 1);
+        color: #{'rgb(var(--dark), 1)'};
         font-weight: 500;
         font-size: calc(14px + (20 - 14) * ((100vw - 300px) / (1920 - 300))); 
     }

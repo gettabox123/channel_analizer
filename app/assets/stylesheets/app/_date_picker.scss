@@ -3,9 +3,9 @@
 .flatpickr-calendar {
     border-radius: 10px;
     box-shadow: var(--box-shadow);
-    border: 1px solid rgba(var(--secondary),.2);
+    border: 1px solid #{'rgba(var(--secondary), .2)'};
     .flatpickr-months {
-        // background: rgb(var(--primary),1);
+        // background: #{'rgb(var(--primary), 1)'};
         border-bottom: 1px solid var(--border_color);
         padding-bottom: 10px;
     }
@@ -20,8 +20,8 @@
     .flatpickr-day {
         &.selected,
         &.today {
-            background-color: rgba(var(--primary), 1);
-            color: rgba(var(--white),1);
+            background-color: #{'rgba(var(--primary), 1)'};
+            color: #{'rgba(var(--white), 1)'};
             border: none;
         }
     }
@@ -34,7 +34,7 @@
         }
         &:hover{
             svg {
-                background-color: rgba(var(--light),0.2);
+                background-color: #{'rgba(var(--light), 0.2)'};
                 border-radius: 50px;
                 fill: var(--dark);
             }

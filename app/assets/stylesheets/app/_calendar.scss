@@ -3,24 +3,24 @@
 .app-calendar {
     &.fc-theme-standard{
         th,td{
-            border-color: rgba(var(--dark), 0.2);
+            border-color: #{'rgba(var(--dark), 0.2)'};
         }
-        border-color: rgba(var(--dark), 0.2);
+        border-color: #{'rgba(var(--dark), 0.2)'};
         .fc-scrollgrid{
            
-            border-color: rgba(var(--dark), 0.2);
+            border-color: #{'rgba(var(--dark), 0.2)'};
             border-radius: var(--app-border-radius);
             overflow: hidden;
         }
     }
 
     .fc-toolbar-title {
-        color: rgba(var(--dark), 0.75);
+        color: #{'rgba(var(--dark), 0.75)'};
         font-weight: 600;
     }
     .fc-col-header-cell-cushion {
         font-size: 15px;
-        color: rgba(var(--dark), 0.75);
+        color: #{'rgba(var(--dark), 0.75)'};
         cursor: default;
         padding: 10px 4px;
     }
@@ -28,20 +28,20 @@
     .fc-h-event {
         padding: 0.5rem 0.25rem;
         text-align: center;
-        background-color: rgba(var(--primary), 0.1);
-        border: 1px solid rgba(var(--primary-dark), 1);
+        background-color: #{'rgba(var(--primary), 0.1)'};
+        border: 1px solid #{'rgba(var(--primary-dark), 1)'};
         font-size: 15px;
         .fc-event-main {
-            color: rgba(var(--primary), 1);
+            color: #{'rgba(var(--primary), 1)'};
         }
     }
     .fc-button-primary {
-        background-color: rgba(var(--primary), 0.3) !important;
-        border-color: rgba(var(--primary), 0.3);
-        color: rgba(var(--primary-dark), 1);
+        background-color: #{'rgba(var(--primary), 0.3)'} !important;
+        border-color: #{'rgba(var(--primary), 0.3)'};
+        color: #{'rgba(var(--primary-dark), 1)'};
         &:active ,&:hover,&:focus-visible {
-            border-color: rgba(var(--primary), 0.3) !important;
-            color: rgba(var(--primary), 1);
+            border-color: #{'rgba(var(--primary), 0.3)'} !important;
+            color: #{'rgba(var(--primary), 1)'};
             outline: none !important;
         }
         &:focus {
@@ -49,15 +49,15 @@
         }
     }
     .fc-button-active {
-        background-color: rgba(var(--primary), 1) !important;
-        border: 1px solid rgba(var(--primary), 1) !important;
+        background-color: #{'rgba(var(--primary), 1)'} !important;
+        border: 1px solid #{'rgba(var(--primary), 1)'} !important;
     }
     .fc-daygrid-event-dot {
-        border-color: rgba(var(--primary), 1);
+        border-color: #{'rgba(var(--primary), 1)'};
     }
     .fc-popover-header {
-        background-color: rgba(var(--primary), 1);
-        color: rgba(var(--white),1);
+        background-color: #{'rgba(var(--primary), 1)'};
+        color: #{'rgba(var(--white), 1)'};
     }
     .fc-daygrid-day {
         .fc-daygrid-day-top {
@@ -67,22 +67,22 @@
             }
         }
         &.fc-day-today {
-            background-color: rgba(var(--primary), 0.1);
-            // border: 1px solid rgba(var(--primary),1);
+            background-color: #{'rgba(var(--primary), 0.1)'};
+            // border: 1px solid #{'rgba(var(--primary), 1)'};
             .fc-daygrid-day-top {
                 a {
                     font-weight: 500;
                     border-radius: 2px;
-                    color: rgba(var(--primary-dark),1);
-                    background-color: rgba(var(--primary),.3);
-                    border: 1px solid rgba(var(--primary-dark),1);
+                    color: #{'rgba(var(--primary-dark), 1)'};
+                    background-color: #{'rgba(var(--primary), .3)'};
+                    border: 1px solid #{'rgba(var(--primary-dark), 1)'};
                 }
             }
         }
     }
 
     .fc-list-event-dot {
-        border: calc(var(--fc-list-event-dot-width) / 2) solid rgba(var(--primary), 1);
+        border: calc(var(--fc-list-event-dot-width) / 2) solid #{'rgba(var(--primary), 1)'};
     }
     &.fc{
         .fc-scrollgrid-sync-table,
@@ -135,13 +135,13 @@
     height: 350px;
     overflow: hidden;
     .event-box {
-        border: 1px solid rgba(var(--dark), 0.2);
+        border: 1px solid #{'rgba(var(--dark), 0.2)'};
         padding: 0.8rem 0.75rem;
         //margin: 0.5rem 1rem;
         border-radius: 10px;
         margin-bottom: 10px;
-        border-left: 4px solid rgba(var(--primary), 1);
-        background-color: rgba(var(--white),.3);
+        border-left: 4px solid #{'rgba(var(--primary), 1)'};
+        background-color: #{'rgba(var(--white), .3)'};
         p {
             overflow: hidden;
             text-overflow: ellipsis;
@@ -150,7 +150,7 @@
             -webkit-box-orient: vertical;
         }
         h6 {
-            color: rgba(var(--dark), 0.75);
+            color: #{'rgba(var(--dark), 0.75)'};
             font-weight: 600;
             overflow: hidden;
             text-overflow: ellipsis;
@@ -161,14 +161,14 @@
     }
     .slick-active {
         &.slick-center {
-            background-color: rgba(var(--primary),.3);
+            background-color: #{'rgba(var(--primary), .3)'};
             box-shadow: var(--box-shadow);
-            border-left: 4px solid rgba(var(--primary-dark), 1);
+            border-left: 4px solid #{'rgba(var(--primary-dark), 1)'};
             h6 {
-                color: rgba(var(--primary-dark), 1);
+                color: #{'rgba(var(--primary-dark), 1)'};
             }
             .text-end {
-                color: rgba(var(--primary-dark), 1);
+                color: #{'rgba(var(--primary-dark), 1)'};
             }
         }
     }
@@ -183,12 +183,12 @@
         .form-check-input{
             width: 1.5rem;
             height: 1.5rem;
-            border: 2px solid rgba(var(--dark), 0.2);
+            border: 2px solid #{'rgba(var(--dark), 0.2)'};
         }
         .form-check-label{
             font-size: 15px;
             font-weight: 500;
-            color: rgba(var(--dark), 0.75);
+            color: #{'rgba(var(--dark), 0.75)'};
         }
     }
 }

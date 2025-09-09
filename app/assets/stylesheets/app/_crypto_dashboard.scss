@@ -28,8 +28,8 @@
         justify-content: end;
         .nav-link {
             border-radius: var(--app-border-radius);
-            color: rgba(var(--secondary), 1) !important;
-            border: 1px dashed rgba(var(--dark), 0.2);
+            color: #{'rgba(var(--secondary), 1)'} !important;
+            border: 1px dashed #{'rgba(var(--dark), 0.2)'};
         }
     }
 }
@@ -37,26 +37,26 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: rgba(var(--light), 0.1);
-    border: 1px dashed rgba(var(--dark), 0.2);
+    background-color: #{'rgba(var(--light), 0.1)'};
+    border: 1px dashed #{'rgba(var(--dark), 0.2)'};
     padding: 0.5rem 1rem;
     border-radius: var(--app-border-radius);
     margin-top: 1rem;
     .form-select {
         font-size: 14px;
-        color: rgba(var(--primary), 1);
+        color: #{'rgba(var(--primary), 1)'};
         font-weight: 500;
         padding-top: 0.5rem;
         padding-bottom: 0.5rem;
         border: none;
-        background-color: rgba(var(--primary), 0.1);
+        background-color: #{'rgba(var(--primary), 0.1)'};
     }
 }
 .currency-coin-box {
-    background-color: rgba(var(--light), 0.1);
+    background-color: #{'rgba(var(--light), 0.1)'};
     padding: 1rem 1.25rem;
     border-radius: var(--app-border-radius);
-    border: 1px dashed rgba(var(--light), 0.2);
+    border: 1px dashed #{'rgba(var(--light), 0.2)'};
     &:hover{
             img {
                 animation: flipInX 1s ease-in-out infinite;
@@ -75,7 +75,7 @@
         }
         & + {
             li {
-                border-top: 1px dashed rgba(var(--dark), 0.2);
+                border-top: 1px dashed #{'rgba(var(--dark), 0.2)'};
             }
         }
 
@@ -104,7 +104,7 @@
 .currency-marekt-table {
     thead {
         th {
-            color: rgba(var(--dark), 0.75);
+            color: #{'rgba(var(--dark), 0.75)'};
             &:nth-child(1) {
                 min-width: 145px;
                 padding-left: 20px;
@@ -128,7 +128,7 @@
     &.table-bottom-border {
         tbody {
             tr {
-                border-top: 1px dashed rgba(var(--dark), 0.2) !important;
+                border-top: 1px dashed #{'rgba(var(--dark), 0.2)'} !important;
             }
         }
     }
@@ -252,8 +252,8 @@
         }
     }
     .currency-coin-box {
-        background-color: rgba(var(--secondary), 0.1);
-        border: 1px dashed rgba(var(--secondary), 0.2);
+        background-color: #{'rgba(var(--secondary), 0.1)'};
+        border: 1px dashed #{'rgba(var(--secondary), 0.2)'};
     }
 }
 

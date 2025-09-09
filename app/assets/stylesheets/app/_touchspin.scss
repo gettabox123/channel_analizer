@@ -16,7 +16,7 @@
 
 .simplespin{
     width: 180px;
-    background-color: rgba(var(--white),1);
+    background-color: #{'rgba(var(--white), 1)'};
     box-shadow: var(--box-shadow);
     display: flex;
     justify-content: center;

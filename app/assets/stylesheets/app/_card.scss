@@ -6,7 +6,7 @@
   margin-bottom: 1.25rem;
   transition: var(--app-transition);
   border-radius: var(--app-border-radius);
-  // border: 1px dashed rgba(var(--secondary),.3);
+  // border: 1px dashed #{'rgba(var(--secondary), .3)'};
   .card-header {
     border: none !important;
     padding-bottom: 0 !important;
@@ -47,10 +47,10 @@
 
   &.card-bordered {
     //background-color: transparent;
-    background: rgba(var(--white), 1);
+    background: #{'rgba(var(--white), 1)'};
 
     .card-footer {
-      border: 1px solid rgba(var(--secondary), .2);
+      border: 1px solid #{'rgba(var(--secondary), .2)'};
       border-radius: var(--app-border-radius);
       margin-top: 0.2rem;
 
@@ -61,7 +61,7 @@
     }
 
     .card-body {
-      border: 1px solid rgba(var(--secondary), .2);
+      border: 1px solid #{'rgba(var(--secondary), .2)'};
       border-radius: var(--app-border-radius);
 
     }
@@ -77,11 +77,11 @@
 
     h5 {
       font-weight: 600;
-      color: rgba(var(--dark), .75);
+      color: #{'rgba(var(--dark), .75)'};
     }
 
     p {
-      color: rgba(var(--dark), .8);
+      color: #{'rgba(var(--dark), .8)'};
       margin-bottom: 0;
     }
   }
@@ -91,11 +91,11 @@
     &.code-footer {
       .source {
         font-size: 20px;
-        color: rgba(var(--dark), 1);
+        color: #{'rgba(var(--dark), 1)'};
         position: absolute;
         right: 20px;
         bottom: 14px;
-        background-color: rgba(var(--dark), 0.1);
+        background-color: #{'rgba(var(--dark), 0.1)'};
         padding: 6px;
         border-radius: 100%;
       }
@@ -118,11 +118,11 @@
   &.code-header {
     .source {
       font-size: 20px;
-      color: rgba(var(--dark), 1);
+      color: #{'rgba(var(--dark), 1)'};
       position: absolute;
       right: 20px;
       top: 14px;
-      background-color: rgba(var(--dark), 0.1);
+      background-color: #{'rgba(var(--dark), 0.1)'};
       padding: 6px;
       border-radius: 100%;
     }
@@ -132,8 +132,8 @@
 .code-header {
   .source {
     font-size: 20px;
-    color: rgba(var(--dark), 1);
-    background-color: rgba(var(--dark), 0.1);
+    color: #{'rgba(var(--dark), 1)'};
+    background-color: #{'rgba(var(--dark), 0.1)'};
     padding: 6px;
     border-radius: 100%;
   }
@@ -145,7 +145,7 @@
     background-color: rgba(#{$color}, 1);
 
     * {
-      color: rgba(var(--white), 1) !important;
+      color: #{'rgba(var(--white), 1)'} !important;
     }
 
     &:hover, &:active, &.active, &.show, &:checked, &:focus {
@@ -176,11 +176,11 @@
       background-color: rgba(#{$color}, 1);
 
       * {
-        color: rgba(var(--white), 1);
+        color: #{'rgba(var(--white), 1)'};
       }
 
       .card-header, .card-footer {
-        border-color: rgba(var(--white), 1);
+        border-color: #{'rgba(var(--white), 1)'};
       }
     }
   }

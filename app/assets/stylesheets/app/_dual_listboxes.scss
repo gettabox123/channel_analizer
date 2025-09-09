@@ -6,11 +6,11 @@
 
   .dual-listbox__button{
     border-radius: 5px;
-    background-color: rgba(var(--primary), 0.9);
+    background-color: #{'rgba(var(--primary), 0.9)'};
     padding: 7px 12px;
 
     &:hover{
-      background-color: rgba(var(--primary), 1);
+      background-color: #{'rgba(var(--primary), 1)'};
       transition: all 0.3s ease;
     }
   }
@@ -21,11 +21,11 @@
        right: 0;
        width: 4px;
        height: 4px;
-       background-color: rgba(var(--secondary),0.1);
+       background-color: #{'rgba(var(--secondary), 0.1)'};
      }
 
      &::-webkit-scrollbar-thumb {
-       background-color: rgba(var(--secondary),0.3);
+       background-color: #{'rgba(var(--secondary), 0.3)'};
        border-radius: 20px;
      }
    }
@@ -38,8 +38,8 @@
 }
 
 .dual-listbox .dual-listbox__item.dual-listbox__item--selected {
-  background-color: rgba(var(--primary), 0.1);
-  color: rgba(var(--primary), 1);
+  background-color: #{'rgba(var(--primary), 0.1)'};
+  color: #{'rgba(var(--primary), 1)'};
 }
 
 .dual-listbox {
@@ -55,28 +55,28 @@
     }
   }
   .dual-listbox__search{
-    color: rgba(var(--secondary), 1);
+    color: #{'rgba(var(--secondary), 1)'};
     padding: 0.4rem 0.75rem;
     border: 1px solid var(--border_color);
     border-radius: var(--app-border-radius);
     &:focus{
-      color: rgba(var(--dark), 1);
-      box-shadow: 0 0 0 0.25rem rgba(var(--primary), 0.3);
-      border: 1px solid rgba(var(--primary), 1);
+      color: #{'rgba(var(--dark), 1)'};
+      box-shadow: 0 0 0 0.25rem #{'rgba(var(--primary), 0.3)'};
+      border: 1px solid #{'rgba(var(--primary), 1)'};
       outline: none;
     }
   }
 }
 .dual-listbox .dual-listbox__title {
   font-weight: 600;
-  color: rgba(var(--dark), 0.60);
+  color: #{'rgba(var(--dark), 0.60)'};
   padding: 0.6rem 1rem;
   border-radius: 1.8rem 1.8rem 0 0;
-  border-color: rgba(var(--dark), 0.20);
+  border-color: #{'rgba(var(--dark), 0.20)'};
 }
 .dual-listbox .dual-listbox__available, .dual-listbox .dual-listbox__selected{
   border-radius: 0 0 1.8rem 1.8rem;
-  border: 1px solid rgba(var(--dark), 0.20);
+  border: 1px solid #{'rgba(var(--dark), 0.20)'};
 }
 .dual-listboxes-wrap{
   .dual-listbox{

@@ -30,7 +30,8 @@
 
       }
       .font-coming-p{
-        color: rgba(var(--secondary));
+        color: #{'rgba(var(--secondary))'}
+;
         font-size: calc(15px + (18 - 15) * ((100vw - 300px) / (1920 - 300)));
       }
       & .timmer-content {
@@ -45,7 +46,7 @@
         & .numbers {
           font-size: calc(22px + (44 - 34) * ((100vw - 300px) / (1920 - 320)));
           font-weight: 600;
-          color: rgba(var(--primary-dark),1);
+          color: #{'rgba(var(--primary-dark), 1)'};
           border-radius: var(--app-border-radius);
           padding: 0 20px;
           width: 100%;
@@ -54,13 +55,14 @@
           margin: 0 19px;
           align-items: center;
           justify-content: center;
-          background-color: rgba(var(--primary), .3);
+          background-color: #{'rgba(var(--primary), .3)'};
 
-          outline: 1px solid rgba(var(--primary));
+          outline: 1px solid #{'rgba(var(--primary))'}
+;
 
             & span:nth-child(even) {
               font-size: calc(14px + (20 - 14) * ((100vw - 300px) / (1920 - 320))) ;
-              color: rgba(var(--primary-dark), .3);
+              color: #{'rgba(var(--primary-dark), .3)'};
               margin: 10px;
               font-weight: 600;
             }

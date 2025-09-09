@@ -22,8 +22,8 @@
         }
       }
       .wizard-steps {
-        background-color: rgba(var(--secondary), 1);
-        color: rgba(var(--white),1);
+        background-color: #{'rgba(var(--secondary), 1)'};
+        color: #{'rgba(var(--white), 1)'};
         border-radius: 10px;
         font-size: 20px;
         position: relative;
@@ -42,7 +42,7 @@
         height: 2px;
         content: "";
         position: absolute;
-        background-color: rgba(var(--secondary), 1);
+        background-color: #{'rgba(var(--secondary), 1)'};
         top: 22px;
         left: 0;
         transition: var(--app-transition);
@@ -51,8 +51,8 @@
       &.activated {
         .wizard-steps,
         &::after {
-          background-color: rgba(var(--primary), 1);
-          color: rgba(var(--white),1);
+          background-color: #{'rgba(var(--primary), 1)'};
+          color: #{'rgba(var(--white), 1)'};
         }
       }
     }
@@ -61,8 +61,8 @@
     li{
       position: relative;
       .wizard-steps {
-        background-color: rgba(var(--secondary), 1);
-        color: rgba(var(--white),1);
+        background-color: #{'rgba(var(--secondary), 1)'};
+        color: #{'rgba(var(--white), 1)'};
         border-radius: 10px;
         display: block;
         width: 45px;
@@ -82,7 +82,7 @@
         height: 100%;
         content: "";
         position: absolute;
-        background-color: rgba(var(--secondary), 1);
+        background-color: #{'rgba(var(--secondary), 1)'};
         top: 100%;
         left: 50%;
         transition: var(--app-transition);
@@ -96,8 +96,8 @@
       &.activated {
         .wizard-steps,
         &::after {
-          background-color: rgba(var(--primary), 1);
-          color: rgba(var(--white),1);
+          background-color: #{'rgba(var(--primary), 1)'};
+          color: #{'rgba(var(--white), 1)'};
         }
       }
     }
@@ -114,7 +114,7 @@
   }
   .wizard-form-error {
     display: none;
-    color: rgba(var(--danger), 1);
+    color: #{'rgba(var(--danger), 1)'};
   }
 }
 

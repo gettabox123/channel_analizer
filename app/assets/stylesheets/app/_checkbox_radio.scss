@@ -22,7 +22,7 @@
 @mixin check_mixin($name, $color) {
   .radiomark {
     &::before {
-      background-color: rgba(var(--white),1);
+      background-color: #{'rgba(var(--white), 1)'};
     }
     &.check-#{$name} {
       background-color: rgba(#{$color}, 1);
@@ -30,7 +30,7 @@
   }
   .checkmark {
     &:before {
-      color: rgba(var(--white),1);
+      color: #{'rgba(var(--white), 1)'};
     }
     &.check-#{$name} {
       background-color: rgba(#{$color}, 1);
@@ -43,8 +43,8 @@
       }
     }
     &.light-#{$name} {
-      border: 1px solid rgba(#{$color}, 0.5);
-      background-color: rgb(#{$color}, 0.1);
+      border: 1px solid #{'rgba(#{$color}, 0.5)'};
+      background-color: #{'rgb(#{$color}, 0.1)'};
       &::before {
         color: rgba(#{$color}, 1);
       }
@@ -140,7 +140,7 @@
         &:before {
           font-family: "tabler-icons" !important;
           content: "\ea5e";
-          background-color: rgb(var(--primary), 1);
+          background-color: #{'rgb(var(--primary), 1)'};
           font-size: 16px;
           padding-left: 2px;
           line-height: 18px;
@@ -173,20 +173,20 @@
       top: 10px;
       left: 15px;
       z-index: 1;
-      color: rgba(var(--white),1);
+      color: #{'rgba(var(--white), 1)'};
       width: 20px;
       height: 20px;
       border-radius: 2px;
-      background-color: rgba(var(--white),1);
+      background-color: #{'rgba(var(--white), 1)'};
     }
     &.radiobox {
       &:before {
-        color: rgba(var(--white),1);
+        color: #{'rgba(var(--white), 1)'};
         width: 20px;
         height: 20px;
         line-height: 24px;
         border-radius: 50px;
-        background-color: rgba(var(--white),1);
+        background-color: #{'rgba(var(--white), 1)'};
       }
     }
     .checkbox-image {
@@ -224,8 +224,8 @@
       &:checked {
         & ~ .select-box {
           .selectitem {
-            border: 2px solid rgb(var(--primary), 1);
-            color: rgb(var(--primary), 1);
+            border: 2px solid #{'rgb(var(--primary), 1)'};
+            color: #{'rgb(var(--primary), 1)'};
           }
         }
       }
@@ -251,13 +251,13 @@
 .form-check-input{
   width: 1rem;
   height: 1rem;
-  border: 2px solid rgba(var(--secondary),.4);
+  border: 2px solid #{'rgba(var(--secondary), .4)'};
   &:checked{
-    background-color: rgba(var(--primary), 1);
-    border-color: rgba(var(--primary), 1);
+    background-color: #{'rgba(var(--primary), 1)'};
+    border-color: #{'rgba(var(--primary), 1)'};
   }
   &:focus{
-    box-shadow: 0 0 0 .25rem rgba(var(--primary), .2);
+    box-shadow: 0 0 0 .25rem #{'rgba(var(--primary), .2)'};
   }
 }
 // >>-- 43 Checkbox Radio css end --<<

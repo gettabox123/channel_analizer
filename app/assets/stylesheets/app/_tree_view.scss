@@ -30,7 +30,7 @@
             }
             .jstree-checkbox {
                 &::before{
-                    background-color: rgba(var(--primary),1);
+                    background-color: #{'rgba(var(--primary), 1)'};
                 }
             }
         }
@@ -51,7 +51,7 @@
                 display: block;
                 width: 16px;
                 height: 16px;
-                border: 1px dashed rgba(var(--dark),.2);
+                border: 1px dashed #{'rgba(var(--dark), .2)'};
                 border-radius: 2px;
             }
     
@@ -63,7 +63,7 @@
                 left: 5px;
                 width: 5px;
                 height: 9px;
-                border: 2px dashed rgba(var(--white),1);
+                border: 2px dashed #{'rgba(var(--white), 1)'};
                 border-top: none;
                 border-left: none;
                 transform: rotate(45deg);
@@ -76,7 +76,7 @@
     }
     .jstree-container-ul{
         .jstree-hovered{
-            background: rgba(var(--white),1) !important;
+            background: #{'rgba(var(--white), 1)'} !important;
         }
     }
 }

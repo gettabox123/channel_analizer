@@ -14,7 +14,7 @@
 
       i {
         font-size: 20px;
-        color: rgb(var(--danger-dark), 1);
+        color: #{'rgb(var(--danger-dark), 1)'};
       }
     }
   }
@@ -27,7 +27,7 @@
 
   .d-flex {
     a {
-      color: rgb(var(--dark), 0.75);
+      color: #{'rgb(var(--dark), 0.75)'};
       font-weight: 600;
     }
   }

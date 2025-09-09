@@ -5,13 +5,13 @@
     justify-content: center;
     align-items: center;
     height: 200px;
-    border: 1px dotted rgb(var(--primary),0.2);
+    border: 1px dotted #{'rgb(var(--primary), 0.2)'};
     gap: 20px;
     border-radius: var(--app-border-radius);
     .simple{
         display: flex;
         flex-direction: column;
-        border: 1px solid rgb(var(--primary),0.2);
+        border: 1px solid #{'rgb(var(--primary), 0.2)'};
         font-size: 20px;
         height: 130px;
         width: 130px;    
@@ -26,9 +26,9 @@
         div{
             font-size: 32px;
             margin-bottom: 5px;
-            background-color: rgba(var(--white),1);
-            color: rgb(var(--primary), 1);
-            border: 2px dotted rgb(var(--dark), 0.2);
+            background-color: #{'rgba(var(--white), 1)'};
+            color: #{'rgb(var(--primary), 1)'};
+            border: 2px dotted #{'rgb(var(--dark), 0.2)'};
             padding: 0px 7px;
             border-radius: var(--bs-border-radius);
             display: flex;
@@ -50,13 +50,13 @@
     justify-content: center;
     align-items: center;
     height: 200px;
-    border: 1px dotted rgb(var(--primary),0.2);
+    border: 1px dotted #{'rgb(var(--primary), 0.2)'};
     gap: 20px;
     border-radius: var(--app-border-radius);
     .customized{
         display: flex;
         flex-direction: column;
-        border: 2px dotted rgb(var(--primary),0.3);
+        border: 2px dotted #{'rgb(var(--primary), 0.3)'};
         font-size: 20px;
         height: 180px;
         width: 180px;    
@@ -70,9 +70,9 @@
         i{
             font-size: 29px;
             margin-bottom: 12px;
-            background-color: rgb(var(--info), 0.1);
-            color: rgb(var(--info), 1);
-            border: 1px dashed rgb(var(--info), 0.5);
+            background-color: #{'rgb(var(--info), 0.1)'};
+            color: #{'rgb(var(--info), 1)'};
+            border: 1px dashed #{'rgb(var(--info), 0.5)'};
             height: 50px;
             width: 50px;
             border-radius: 50%;
@@ -85,7 +85,7 @@
     p{
         margin-top: 3px;
         text-align: center;
-        color: rgb(var(--secondary),1);
+        color: #{'rgb(var(--secondary), 1)'};
     }
 }
 .under-tab-section{

@@ -2,14 +2,14 @@
 
 header {
   .offcanvas-backdrop {
-    background-color: rgba(var(--dark), 1);
+    background-color: #{'rgba(var(--dark), 1)'};
     &.show {
       opacity: 0.1;
     }
   }
   .offcanvas{
     .offcanvas-title {
-      color: rgb(var(--dark), 0.75);
+      color: #{'rgba(var(--dark), 0.75)'};
       font-weight: 600;
     }
   }
@@ -44,7 +44,7 @@ header {
           font-size: 20px;
           cursor: pointer;
           display: flex;
-          background-color: rgb(var(--dark), 0.1);
+          background-color: #{'rgba(var(--dark), 0.1)'};
           border-radius: 50px;
           padding: 0.5rem;
         }
@@ -55,7 +55,7 @@ header {
           margin-right: 13px;
 
           .card-header {
-            border-bottom: 1px dotted rgba(var(--secondary), 0.3);
+            border-bottom: 1px dotted #{'rgba(var(--secondary), 0.3)'};
             .ti {
               position: absolute;
               left: 1.5rem;
@@ -66,7 +66,7 @@ header {
         }
 
         .header-card {
-          box-shadow: 0 0.2rem 1.2rem rgba(var(--dark), 0.2);
+          box-shadow: 0 0.2rem 1.2rem #{'rgba(var(--dark), 0.2)'};
           border: none;
           margin-bottom: 1.25rem;
         }
@@ -77,11 +77,11 @@ header {
           i {
             &.ti {
               font-size: 24px;
-              color: rgb(var(--secondary), 0.8);
+              color: #{'rgba(var(--secondary), 0.8)'};
 
               transition: var(--app-transition);
               &:hover {
-                color: rgb(var(--primary), 1);
+                color: #{'rgba(var(--primary), 1)'};
                 transition: var(--app-transition);
               }
             }
@@ -105,19 +105,19 @@ header {
               border: 0;
               margin-bottom: 0;
               .nav-link {
-                background-color: rgba(var(--light), 0.1);
-                color: rgba(var(--white),1) !important;
+                background-color: #{'rgba(var(--light), 0.1)'};
+                color: #{'rgba(var(--white), 1)'} !important;
                 &.active {
-                  border: 1px dashed rgb(var(--light), 1);
-                  background-color: rgb(var(--light), 0.4) !important;
-                  color: rgba(var(--white),1) !important;
+                  border: 1px dashed #{'rgba(var(--light), 1)'};
+                  background-color: #{'rgba(var(--light), 0.4)'} !important;
+                  color: #{'rgba(var(--white), 1)'} !important;
                 }
               }
             }
           }
 
           .head-icon {
-            border-right: 1px solid rgb(var(--secondary), 0.2);
+            border-right: 1px solid #{'rgba(var(--secondary), 0.2)'};
             font-size: 18px;
             padding: 6px;
             padding-right: 12px;
@@ -127,7 +127,7 @@ header {
           .cloud-body {
             padding: 0;
             height: 187px;
-            background-color: rgba(var(--black),1);
+            background-color: #{'rgba(var(--black), 1)'};
             overflow: auto;
           }
           .cloud-content-box {
@@ -136,12 +136,12 @@ header {
             .cloud-box {
               min-width: 68px;
               height: 187px;
-              color: rgba(var(--white),1);
+              color: #{'rgba(var(--white), 1)'};
               text-align: center;
               transition:min-width 0.3s; 
               padding: 1.25rem 0;
               h6 {
-                color: rgba(var(--white),1);
+                color: #{'rgba(var(--white), 1)'};
                 margin-bottom: 1rem;
               }
               p {
@@ -161,17 +161,17 @@ header {
             }
           }
           .btn {
-            border: 1px dashed rgba(var(--light), 0.2);
+            border: 1px dashed #{'rgba(var(--light), 0.2)'};
           }
         }
 
         .header-language {
           li {
-            color: rgb(var(--secondary), 1);
+            color: #{'rgba(var(--secondary), 1)'};
             &:hover,
             .active {
-              background-color: rgba(var(--primary), 0.1);
-              color: rgba(var(--primary), 1) !important;
+              background-color: #{'rgba(var(--primary), 0.1)'};
+              color: #{'rgba(var(--primary), 1)'} !important;
               transition: var(--app-transition);
             }
           }
@@ -223,7 +223,7 @@ header {
           }
           .search-list {
             .highlight-searchtext{
-              color: rgb(var(--primary), 1);
+              color: #{'rgba(var(--primary), 1)'};
               font-weight: 600;
             }
             .search-list-item {
@@ -291,7 +291,7 @@ header {
             border-radius: 18px;
           }
           .head-box-footer {
-            border-top: 1px dotted rgb(var(--dark), 0.2);
+            border-top: 1px dotted #{'rgba(var(--dark), 0.2)'};
             .header-cart-btn {
               display: flex;
               gap: 0.5rem;
@@ -383,7 +383,7 @@ header {
             margin-right: 0;
             padding: 6px 12px;
             a {
-              color: rgb(var(--dark), 0.75);
+              color: #{'rgba(var(--dark), 0.75)'};
             }
           }
           .dropdown-menu {
@@ -402,7 +402,7 @@ header {
 
           a {
             display: flex;
-            color: rgba(var(--secondary), 1);
+            color: #{'rgba(var(--secondary), 1)'};
             align-items: center;
           }
 
@@ -429,17 +429,17 @@ header {
         display: flex;
         align-items: center;
         padding: 0.5rem 1rem;
-        border: 1px solid rgba(var(--secondary), 0.2);
+        border: 1px solid #{'rgba(var(--secondary), 0.2)'};
         margin: 0.5rem;
         border-radius: var(--app-border-radius);
         a{
-          color: rgb(var(--dark), 0.8);
+          color: #{'rgba(var(--dark), 0.8)'};
         }
         //&:first-child {
         //  border-top: none;
         //}
         &:hover {
-          background-color: rgb(var(--light), 0.1);
+          background-color: #{'rgba(var(--light), 0.1)'};
         }
         & ~ .hidden-massage {
           display: none;

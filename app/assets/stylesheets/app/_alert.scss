@@ -8,10 +8,10 @@
     .alert-#{$name} {
         background-color: rgba(#{$color}, 1);
         border: 1px solid rgba(#{$color}, 1);
-        color: rgba(var(--white),1);
+        color: #{'rgba(var(--white), 1)'};
         &.alert-light,
         &.alert-warning{
-            color: rgba(var(--dark),1) !important;
+            color: #{'rgba(var(--dark), 1)'} !important;
         }
     }
     .alert-outline-#{$name} {
@@ -19,12 +19,12 @@
         color: rgba(#{$color}, 1);
         &:hover {
             background-color: rgba(#{$color}, 1);
-            color: rgba(var(--white),1);
+            color: #{'rgba(var(--white), 1)'};
             transition: var(--app-transition);
         }
         &.alert-outline-light,
         &.alert-outline-warning{
-            color: rgba(var(--dark),1) !important;
+            color: #{'rgba(var(--dark), 1)'} !important;
         }
     }
     .alert-light-#{$name} {
@@ -36,7 +36,7 @@
             color: rgba(#{$light-color}, 1);
         }
         &.alert-light-light{
-            color: rgba(var(--dark-light),1) !important;
+            color: #{'rgba(var(--dark-light), 1)'} !important;
         }
     }
     .alert-light-border-#{$name}{
@@ -47,7 +47,7 @@
             background-color: rgba(#{$color}, 0.4);
         }
         &.alert-light-border-light {
-            color: rgba(var(--dark-light),1) !important;
+            color: #{'rgba(var(--dark-light), 1)'} !important;
         }
     }
     .alert-border-#{$name} {
@@ -57,12 +57,12 @@
     .alert-label {
         &.alert-label-#{$name}{
             background-color: rgba(#{$color}, 0.6);
-            //color: rgba(var(--white),1);
+            //color: #{'rgba(var(--white), 1)'};
             color: rgba(#{$light-color}, 1);
             .label-icon {
                 &.label-icon-#{$name}{
                     background-color: rgba(#{$color}, 1);
-                    color: rgba(var(--white),1);
+                    color: #{'rgba(var(--white), 1)'};
 
                 }
             }
@@ -101,7 +101,7 @@
     .alert-header{
         padding: 10px;
         margin-bottom: 20px;
-        background-color:rgba( var(--danger));
+        background-color:#{'rgba( var(--danger))'};
         border-radius: 6px 6px 0 0;
         text-align: end;
     }

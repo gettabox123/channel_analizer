@@ -18,7 +18,7 @@
     content: "";
     width: 60px;
     height: 30px;
-    background-color: rgba(var(--white),1);
+    background-color: #{'rgba(var(--white), 1)'};
     border-radius: 20px;
     border: 1px solid var(--light-gray);
     transition: background-color 200ms ease-in-out;
@@ -35,8 +35,8 @@
     left: .2em;
     width: 1.8em;
     height: 1.8em;
-    background-color: rgba(var(--danger), 1);
-    color: rgba(var(--white),1);
+    background-color: #{'rgba(var(--danger), 1)'};
+    color: #{'rgba(var(--white), 1)'};
     border-radius: 1em;
     transition: background-color 200ms ease-in-out, transform 200ms ease-in-out;
   }
@@ -46,13 +46,13 @@
   }
 
   input[type="checkbox"].toggle:checked + label::before {
-    background-color: rgba(var(--success), 0.40);
+    background-color: #{'rgba(var(--success), 0.40)'};
   }
 
   input[type="checkbox"].toggle:checked + label::after {
     content: "\2713";
     transform: translateX(100%);
-    background-color: rgba(var(--success), 1);
+    background-color: #{'rgba(var(--success), 1)'};
   }
 
   input[type="checkbox"].toggle:disabled + label {
@@ -93,7 +93,7 @@
 
 @mixin switch_border($name, $color) {
   .switch-border-#{$name} input[type="checkbox"].toggle + label::before {
-    background-color: rgba(var(--white),1);
+    background-color: #{'rgba(var(--white), 1)'};
     border: 1px solid rgba(#{$color}, 1) !important;
   }
 }
@@ -106,7 +106,7 @@
 @mixin switch-unchecked($name, $color) {
   .switch-unchecked-#{$name} input[type="checkbox"].toggle + label::after {
     background-color: rgba(#{$color}, 1);
-    color: rgba(var(--white),1);
+    color: #{'rgba(var(--white), 1)'};
   }
 }
 .switch-unchecked{

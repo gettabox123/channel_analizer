@@ -7,7 +7,7 @@
     &[class*=bg-]{
       border-bottom: 0;
       .nav-link{
-        color: rgba(var(--white),1);
+        color: #{'rgba(var(--white), 1)'};
       }
     }
 
@@ -77,10 +77,10 @@
       &.nav-tabs[class*=bg-] {
       .nav-item{
         .nav-link{
-          color: rgba(var(--white),1) !important;
+          color: #{'rgba(var(--white), 1)'} !important;
           &.active{
               color:rgba(#{$color},1) !important;
-              background-color: rgba(var(--white),1) !important;
+              background-color: #{'rgba(var(--white), 1)'} !important;
              }
           }
         }
@@ -94,7 +94,7 @@
         color: rgba(#{$color},1) !important;
         &.active{
             background-color: rgba(#{$color},1) !important;
-            color: rgba(var(--white),1) !important;
+            color: #{'rgba(var(--white), 1)'} !important;
            }
           }
         }

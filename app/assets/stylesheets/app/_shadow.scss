@@ -79,13 +79,13 @@ box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;;
     box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
 }
 // .box-shadow-25 {
-//     box-shadow: rgba(var(--primary), 0.2) -4px 13px 15px;
+//     box-shadow: #{'rgba(var(--primary), 0.2)'} -4px 13px 15px;
 // }
 
 @mixin shadow_box_mixin($name, $color) {
     .box-shadow-#{$name} {
         background-color: rgba(#{$color},1);
-        color: rgba(var(--white),1);
+        color: #{'rgba(var(--white), 1)'};
         &.box-shadow-25 {
             box-shadow: rgba(#{$color},0.2) -4px 13px 15px;
         }

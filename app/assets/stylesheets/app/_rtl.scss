@@ -523,7 +523,7 @@
     & + {
       .taem-contentbox {
         border-left: none !important;
-        border-right: 2px dashed rgba(var(--secondary), 0.1);
+        border-right: 2px dashed #{'rgba(var(--secondary), 0.1)'};
       }
     }
   }
@@ -699,7 +699,7 @@
     .side-timeline-section {
       &.right-side {
         border-left: 0;
-        border-right: 2px dotted rgb(var(--dark), 0.1);
+        border-right: 2px dotted #{'rgb(var(--dark), 0.1)'};
         margin-right: auto;
         margin-left: 0;
 
@@ -715,7 +715,7 @@
       }
 
       &.left-side {
-        border-left: 2px dotted rgb(var(--dark), 0.1);
+        border-left: 2px dotted #{'rgb(var(--dark), 0.1)'};
         border-right: 0;
 
         .side-timeline-icon {

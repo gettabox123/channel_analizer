@@ -9,7 +9,7 @@
                 transition: var(--app-transition);
                 transform: translateY(-1px);
                >div{
-                background-color: rgba(var(--secondary),0.15) !important;
+                background-color: #{'rgba(var(--secondary), 0.15)'} !important;
                }
             }
         }

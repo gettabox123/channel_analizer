@@ -1,7 +1,7 @@
 // >>-- 99 Prisum css start --<<
 
 :not(pre)>code[class*=language-], pre[class*=language-]{
-  background: rgba(var(--light), 0.2);
+  background: #{'rgba(var(--light), 0.2)'};
   margin: 0;
   border-radius: var(--app-border-radius);
 }

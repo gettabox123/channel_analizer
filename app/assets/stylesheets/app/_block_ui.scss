@@ -3,17 +3,17 @@
         z-index: 1004 !important;
 }
 .bolckui-msg-box{
-    background-color: rgb(var(--primary));
+    background-color: #{'rgb(var(--primary))'};
     padding: 10px 0;
-    color: rgba(var(--white),1);
+    color: #{'rgba(var(--white), 1)'};
     border-radius: 10px;
 }
 .block-msg-card{
     .msg-card{
         width: 100%;
-        background-color: rgb(var(--warning));
+        background-color: #{'rgb(var(--warning))'};
         padding: 0.938rem;
-        color: rgba(var(--white),1);
+        color: #{'rgba(var(--white), 1)'};
         border-radius: 10px;
     }
     .blockMsg{
@@ -24,7 +24,7 @@
 }
 
 .mutiple-msg {
-    color: rgba(var(--white),1);
+    color: #{'rgba(var(--white), 1)'};
     font-weight: 600;
     font-size: 20px;
 }
@@ -49,7 +49,7 @@
         aspect-ratio: 1;
         display: grid;
         border-radius: 50%;
-        background: linear-gradient(0deg ,rgb(var(--light)) 30%,#0000 0 70%,rgb(var(--light),.2) 0) 50%/8% 100%, linear-gradient(90deg,rgb(var(--light)) 30%,#0000 0 70%,rgb(var(--light),.1) 0) 50%/100% 8%;
+        background: linear-gradient(0deg ,#{'rgb(var(--light))'} 30%,#0000 0 70%,#{'rgb(var(--light), .2)'} 0) 50%/8% 100%, linear-gradient(90deg,#{'rgb(var(--light))'} 30%,#0000 0 70%,#{'rgb(var(--light), .1)'} 0) 50%/100% 8%;
         background-repeat: no-repeat;
         animation: spinnerz 1s infinite steps(12);
         &::before {

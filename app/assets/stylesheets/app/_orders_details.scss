@@ -10,7 +10,7 @@
                     min-width: 180px;
                 }
                 th {
-                    color: rgba(var(--dark), 0.8);
+                    color: #{'rgba(var(--dark), 0.8)'};
                     font-weight: 600;
                 }
                 th:nth-child(6),
@@ -25,9 +25,9 @@
         tbody {
             tr {
                 td {
-                    color: rgba(var(--scendary), 0.75);
+                    color: #{'rgba(var(--scendary), 0.75)'};
                     h6 {
-                        color: rgba(var(--dark), 1);
+                        color: #{'rgba(var(--dark), 1)'};
                         font-weight: 600;
                     }
                 }
@@ -40,10 +40,10 @@
     tbody {
         tr {
             td {
-                color: rgba(var(--secondary), 0.8);
+                color: #{'rgba(var(--secondary), 0.8)'};
                 font-weight: 500;
                 h6 {
-                    color: rgba(var(--dark), 0.8);
+                    color: #{'rgba(var(--dark), 0.8)'};
                     font-weight: 500;
                 }
             }

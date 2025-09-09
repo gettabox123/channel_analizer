@@ -10,9 +10,9 @@
         ul {
             li{
                 font-size: 16px; 
-                color: rgba(var(--secondary),1);
+                color: #{'rgba(var(--secondary), 1)'};
                 i{
-                    color: rgba(var(--dark),.75);  
+                    color: #{'rgba(var(--dark), .75)'};  
                 }
                 a {
                     margin-right: 15px;
@@ -25,7 +25,7 @@
     .footer-first{
         p{
             font-size: 16px; 
-            color: rgba(var(--secondary),1);
+            color: #{'rgba(var(--secondary), 1)'};
         }
     }
 }
@@ -33,11 +33,11 @@
     .footer-#{$name} {
         background-color: rgba(#{$color},1);
         .footer-brand{
-            color: rgba(var(--white),1);
+            color: #{'rgba(var(--white), 1)'};
         }
             li{
                a{
-                color: rgba(var(--white),1) !important;
+                color: #{'rgba(var(--white), 1)'} !important;
                } 
             }
             

@@ -3,12 +3,12 @@
   li{
     padding: 0.8rem 0.75rem;
     border-radius: var(--app-border-radius);
-    color: rgb(var(--dark), 0.75);
+    color: #{'rgb(var(--dark), 0.75)'};
     font-weight: 500;
     cursor: pointer;
     &.active{
-      background-color: rgba(var(--primary), 1) !important;
-      color: rgba(var(--white),1) !important;
+      background-color: #{'rgba(var(--primary), 1)'} !important;
+      color: #{'rgba(var(--white), 1)'} !important;
 
     }
   }
@@ -60,8 +60,8 @@
             text-align: center;
             margin-bottom: 0;
             border-radius: 100%;
-            background-color: rgba(var(--white),1);
-            border: 2px solid rgb(var(--light), 0.1);
+            background-color: #{'rgba(var(--white), 1)'};
+            border: 2px solid #{'rgb(var(--light), 0.1)'};
             cursor: pointer;
             font-weight: normal;
             transition: all 0.2s ease-in-out;
@@ -72,15 +72,15 @@
           height: 120px;
           position: relative;
           border-radius: 50%;
-          box-shadow: 0 2px 4px 0 rgb(var(--dark), 0.1);
+          box-shadow: 0 2px 4px 0 #{'rgb(var(--dark), 0.1)'};
 
           > div {
             width: 100%;
             height: 100%;
             background-image: url("../images/avtar/9.png");
             border-radius: 100%;
-            background-color: rgb(var(--warning), 1);
-            border: 4px dashed rgb(var(--dark), 1);
+            background-color: #{'rgb(var(--warning), 1)'};
+            border: 4px dashed #{'rgb(var(--dark), 1)'};
             background-size: cover;
             background-repeat: no-repeat;
             background-position: center;
@@ -109,7 +109,7 @@
       margin: 5px;
       display: inline-block;
       &.my-story {
-        outline: 2px solid rgb(var(--primary), 0.8);
+        outline: 2px solid #{'rgb(var(--primary), 0.8)'};
         outline-offset: 5px;
         border-radius: 10px;
       }
@@ -117,7 +117,7 @@
         position: absolute;
         top: 0;
         margin: 10px;
-        border: 3px solid rgba(var(--white),1);
+        border: 3px solid #{'rgba(var(--white), 1)'};
         border-radius: 50%;
       }
     }
@@ -130,7 +130,7 @@
     display: flex;
     background-color: transparent;
     box-shadow: none;
-    border: 1px solid rgba(var(--secondary), 0.2);
+    border: 1px solid #{'rgba(var(--secondary), 0.2)'};
     border-radius:var(--bs-border-radius);
     &.chat-tabs{
       box-shadow: none;
@@ -140,7 +140,7 @@
       list-style: none;
       padding: 16px 18px;
       font-weight: 500;
-      color:rgba(var(--dark),.75);
+      color:#{'rgba(var(--dark), .75)'};
       cursor: pointer;
       border-bottom: solid 2px transparent;
       letter-spacing: 1px;
@@ -152,11 +152,11 @@
         vertical-align: text-bottom;
       }
       &:hover{
-        color: rgba(var(--primary),1);
+        color: #{'rgba(var(--primary), 1)'};
       }
       &.active {
-        color: rgba(var(--primary),1);
-        border-color: rgba(var(--primary),1);
+        color: #{'rgba(var(--primary), 1)'};
+        border-color: #{'rgba(var(--primary), 1)'};
       }
     }
   }
@@ -182,13 +182,13 @@
 .post-container {
   .post-upload{
     &.filepond--root {
-      background-color: rgba(var(--white),1) !important;
-      border: 2px dotted rgb(var(--dark), 0.2);
+      background-color: #{'rgba(var(--white), 1)'} !important;
+      border: 2px dotted #{'rgb(var(--dark), 0.2)'};
       border-radius: 18px;
       overflow: hidden;
       margin-bottom: 0;
       .filepond--drop-label {
-        background-color: rgba(var(--white),1) !important;
+        background-color: #{'rgba(var(--white), 1)'} !important;
         height: 150px;
       }
     }
@@ -281,7 +281,7 @@
   grid-gap: 0;
   align-items: start;
   .img-box {
-    border: 1px solid rgba(var(--white),1);
+    border: 1px solid #{'rgba(var(--white), 1)'};
     position: relative;
     &:hover {
       .transparent-box2 {
@@ -295,7 +295,7 @@
     height: auto;
   }
   .caption {
-    color: rgba(var(--white),1);
+    color: #{'rgba(var(--white), 1)'};
     font-size: 1.5rem;
   }
   .transparent-box {
@@ -314,7 +314,7 @@
   .transparent-box2 {
     @extend %transparentbox;
     .captions {
-      color: rgba(var(--white),1);
+      color: #{'rgba(var(--white), 1)'};
       text-align: center;
       padding-top: 10px;
     }
@@ -354,7 +354,7 @@
     grid-row: 1 2;
     grid-column: 1 1;
     height: auto;
-    border: 1px solid rgba(var(--white),1);
+    border: 1px solid #{'rgba(var(--white), 1)'};
     justify-content: center;
     align-items: start;
     position: relative;
@@ -370,7 +370,7 @@
   .transparent-box3 {
     @extend %transparentbox;
     .description-caption{
-      color: rgba(var(--white),1);
+      color: #{'rgba(var(--white), 1)'};
       text-align: center;
       padding-top: 10px;
     }
@@ -390,8 +390,8 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border: 1px solid rgba(var(--dark), 0.2);
-  background-color: rgb(var(--light), 0.1);
+  border: 1px solid #{'rgba(var(--dark), 0.2)'};
+  background-color: #{'rgb(var(--light), 0.1)'};
   border-radius: 10px;
   p{
     overflow: hidden;
@@ -426,7 +426,7 @@
       top: 0;
       left: 0;
       border-radius: 10px;
-      background-color: rgb(var(--dark), .2);
+      background-color: #{'rgb(var(--dark), .2)'};
       position: absolute;
       -webkit-backdrop-filter: blur(2px);
       backdrop-filter: blur(2px);
@@ -435,14 +435,14 @@
     &:hover{
       &::after{
         backdrop-filter: blur(1px);
-        background-color: rgb(var(--dark), .1);
+        background-color: #{'rgb(var(--dark), .1)'};
       }
     }
     .story-icon {
       position: absolute;
       top: 0;
       margin: 10px;
-      border: 3px solid rgba(var(--white),1);
+      border: 3px solid #{'rgba(var(--white), 1)'};
       border-radius: 50%;
       z-index: 1;
     }

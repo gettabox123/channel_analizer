@@ -7,7 +7,7 @@
   .timeline-section {
     position: relative;
     display: flex;
-    border-left: 2px dotted rgb(var(--dark), 0.1);
+    border-left: 2px dotted #{'rgb(var(--dark), 0.1)'};
     padding-bottom: 2rem;
 
     &:last-child {
@@ -19,7 +19,7 @@
       position: absolute;
       top: 0px;
       left: -17px;
-      background-color: rgba(var(--white),1);
+      background-color: #{'rgba(var(--white), 1)'};
     }
 
     .timeline-content {
@@ -49,7 +49,7 @@
       padding: 10px;
       border-radius: 10px;
       p {
-        color: rgb(var(--dark), 0.75);
+        color: #{'rgb(var(--dark), 0.75)'};
         font-weight: 500;
         line-break: anywhere;
         overflow: hidden;
@@ -62,11 +62,11 @@
 
     .side-timeline-icon {
       position: absolute;
-      background-color: rgba(var(--white),1);
+      background-color: #{'rgba(var(--white), 1)'};
     }
 
     &.right-side {
-      border-left: 2px dotted rgb(var(--dark), 0.1);
+      border-left: 2px dotted #{'rgb(var(--dark), 0.1)'};
       margin-left: auto;
 
       .side-timeline-icon {
@@ -79,7 +79,7 @@
     }
 
     &.left-side {
-      border-right: 2px dotted rgb(var(--dark), 0.1);
+      border-right: 2px dotted #{'rgb(var(--dark), 0.1)'};
 
       .side-timeline-icon {
         right: -13px;
@@ -103,7 +103,7 @@
     .conference-timeline-content {
       div:nth-child(3) {
         z-index: 1111;  
-        background: rgba(var(--white),1);
+        background: #{'rgba(var(--white), 1)'};
         position: absolute;
         right: 0px;
         bottom: 151px;
@@ -133,7 +133,7 @@
       height: 1px;
       top: 50%;
       transform: translateY(-50%);
-      border: 1px solid rgb(var(--secondary), 0.5);
+      border: 1px solid #{'rgb(var(--secondary), 0.5)'};
     }
 
     .timeline-article {
@@ -159,7 +159,7 @@
         top: 50%;
         left: 237px;
         border-radius: 50%;
-        background: rgba(var(--white),1);
+        background: #{'rgba(var(--white), 1)'};
       }
     }
   }
@@ -191,7 +191,7 @@
 
   .slick-prev:before,
   .slick-next:before {
-    color: rgb(var(--primary), 1);
+    color: #{'rgb(var(--primary), 1)'};
   }
 
   .slick-prev {
@@ -210,8 +210,8 @@
   top: 50%;
   font-size: 18px;
   transform: translateY(-50%);
-  background-color: rgb(var(--primary), 0.1);
-  color: rgb(var(--primary), 1);
+  background-color: #{'rgb(var(--primary), 0.1)'};
+  color: #{'rgb(var(--primary), 1)'};
   padding: 10px;
   border-radius: 10px;
   z-index: 11;
@@ -226,7 +226,7 @@
     .conference-timeline-content {
       div:nth-child(3) {
         z-index: 1111;
-        background: rgba(var(--white),1);
+        background: #{'rgba(var(--white), 1)'};
         position: absolute;
         right: 0px;
         bottom: 151px;
@@ -256,7 +256,7 @@
       height: 1px;
       top: 50%;
       transform: translateY(-50%);
-      border: 1px solid rgb(var(--secondary), 0.5);
+      border: 1px solid #{'rgb(var(--secondary), 0.5)'};
     }
 
     .timeline-article {
@@ -282,7 +282,7 @@
         top: 50%;
         left: 237px;
         border-radius: 50%;
-        background: rgba(var(--white),1);
+        background: #{'rgba(var(--white), 1)'};
       }
     }
   }
@@ -314,7 +314,7 @@
 
   .slick-prev:before,
   .slick-next:before {
-    color: rgb(var(--primary), 1);
+    color: #{'rgb(var(--primary), 1)'};
   }
 
   .slick-prev {

@@ -42,7 +42,7 @@ $colors: (
   .btn-#{$name} {
     background-color: rgba(#{$color}, 1);
     border: 1px solid rgba(#{$color}, 1);
-    color: rgba(var(--white), 1);
+    color: #{'rgba(var(--white), 1)'};
 
     &:hover, &:active, &.active, &.show, &:checked, &:focus, &:focus-visible, &.disabled {
       background-color: rgba(#{$color}, 1) !important;
@@ -58,7 +58,7 @@ $colors: (
 
     &:hover, &.active, &.show, &:checked, &:focus, &:focus-visible {
       background-color: rgba(#{$color}, 1);
-      color: rgba(var(--white), 1);
+      color: #{'rgba(var(--white), 1)'};
     }
   }
 
@@ -79,7 +79,7 @@ $colors: (
       color: rgba(#{$light-color}, 0.8);
     }
     &.btn-light-light{
-      color: rgba(var(--dark-light),1) !important;
+      color: #{'rgba(var(--dark-light), 1)'} !important;
     }
   }
 }
@@ -98,7 +98,7 @@ $colors: (
       content: "";
       width: 100%;
       height: 100%;
-      background-color: rgba(var(--dark), 0.03);
+      background-color: #{'rgba(var(--dark), 0.03)'};
       position: absolute;
       left: 0;
       top: 0;
@@ -107,13 +107,13 @@ $colors: (
   }
 
   &.btn-link {
-    color: rgba(var(--primary), 1);
+    color: #{'rgba(var(--primary), 1)'};
   }
 
   //&.btn-light-warning,
   //&.btn-outline-warning,
   //&.btn-warning {
-  //  color: rgba(var(--dark), .75);
+  //  color: #{'rgba(var(--dark), .75)'};
   //}
 
   &.icon-btn {

@@ -28,7 +28,7 @@
 
 .simple-pricing-card {
     box-shadow: var(--box-shadow);
-    border: 1px solid rgba(var(--secondary),.2);
+    border: 1px solid #{'rgba(var(--secondary), .2)'};
     .simple-price-body {
         .simple-price-value {
             color: #fff;
@@ -57,7 +57,7 @@
     }
     .app-divider-v{
         &:before{
-            border: 1px solid rgba(var(--secondary),.2);
+            border: 1px solid #{'rgba(var(--secondary), .2)'};
         }
     }
 
@@ -78,10 +78,10 @@
             width: 100%;
             -webkit-backface-visibility: hidden;
             backface-visibility: hidden;
-            background-color: rgba(var(--white),1);
+            background-color: #{'rgba(var(--white), 1)'};
             border-radius: var(--app-border-radius);
             padding: 6px 12px;
-            border: 1px solid rgba(var(--secondary),.2);
+            border: 1px solid #{'rgba(var(--secondary), .2)'};
 
             .pricing-header {
                 margin-top: 20px;
@@ -104,7 +104,7 @@
                         margin: 20px 0 0 0;
                         font-size: 14px;
                         font-weight: 500;
-                        color: rgb(var(--dark), 0.75);
+                        color: #{'rgb(var(--dark), 0.75)'};
                     }
                 }
             }
@@ -125,7 +125,7 @@
 }
 .pricing-plan-section{
     .pricing-cards{
-        border: 1px solid rgba(var(--secondary),.2);
+        border: 1px solid #{'rgba(var(--secondary), .2)'};
     }
 }
 // >>-- 52 Pricing css end --<<

@@ -38,14 +38,14 @@
                     }
                     &:nth-child(3){
                         font-weight: 500;
-                        color: rgba(var(--success),1);
+                        color: #{'rgba(var(--success), 1)'};
                     }
                     &:nth-child(6){
-                        color: rgba(var(--dark),1);
+                        color: #{'rgba(var(--dark), 1)'};
                         font-weight: 600;
                     }
                     &:nth-child(7){
-                        color: rgba(var(--info-dark),1);
+                        color: #{'rgba(var(--info-dark), 1)'};
                         font-weight: 600;
                     }
                 }

@@ -3,15 +3,15 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: rgba(var(--light), 0.05);
+    background-color: #{'rgba(var(--light), 0.05)'};
     padding: 15px 26px;
     border-radius: var(--bs-border-radius);
     h6 {
-        color: rgba(var(--dark), 0.75);
+        color: #{'rgba(var(--dark), 0.75)'};
         font-weight: 600;
     }
     span {
-        color: rgba(var(--dark), 0.8);
+        color: #{'rgba(var(--dark), 0.8)'};
     }
     .tab {
         .tabs-steps {
@@ -19,14 +19,14 @@
             text-align: center;
             font-size: 22px;
             border-radius: 5px;
-            background-color: rgba(var(--dark), 0.1);
-            border: 1px dashed rgba(var(--dark), 0.6);
+            background-color: #{'rgba(var(--dark), 0.1)'};
+            border: 1px dashed #{'rgba(var(--dark), 0.6)'};
         }
         &.checkout-current-step {
             .tabs-steps {
-                background-color: rgba(var(--dark), 1);
-                color: rgba(var(--white),1);
-                border: 1px dashed rgba(var(--white),1);
+                background-color: #{'rgba(var(--dark), 1)'};
+                color: #{'rgba(var(--white), 1)'};
+                border: 1px dashed #{'rgba(var(--white), 1)'};
             }
         }
     }
@@ -34,7 +34,7 @@
 
 .tabs-contents {
     display: none;
-    background-color: rgba(var(--light), 0.05);
+    background-color: #{'rgba(var(--light), 0.05)'};
     padding: 0.5rem;
     &.checkout-current-step {
         display: block;
@@ -45,7 +45,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border: 1px dashed rgba(var(--dark), 0.6);
+    border: 1px dashed #{'rgba(var(--dark), 0.6)'};
     border-radius: var(--app-border-radius);
     padding: 0.5rem 1.25rem;
     //padding: 15px 10px;
@@ -54,7 +54,7 @@
         text-align: end;
         align-self: self-start !important;
         h5 {
-            color: rgba(var(--dark), 0.75);
+            color: #{'rgba(var(--dark), 0.75)'};
             font-weight: 600;
         }
     }
@@ -62,22 +62,22 @@
         width: 80px;
         height: 80px;
         overflow: hidden;
-        // border: 1px dashed rgba(var(--dark), 0.6);
+        // border: 1px dashed #{'rgba(var(--dark), 0.6)'};
         border-radius: var(--app-border-radius);
     }
     h6 {
-        color: rgba(var(--dark), 0.8);
+        color: #{'rgba(var(--dark), 0.8)'};
         font-weight: 600;
         margin-bottom: 0;
         span {
             font-size: 13px;
-            color: rgba(var(--dark), 0.75);
+            color: #{'rgba(var(--dark), 0.75)'};
         }
     }
     p{
         margin-bottom: 0;
         span{
-            color: rgba(var(--dark), .75);
+            color: #{'rgba(var(--dark), .75)'};
         }
     }
 }
